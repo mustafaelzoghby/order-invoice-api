@@ -14,7 +14,7 @@ sales journal at the end of the month.
 &nbsp;
 [![Swagger docs](https://img.shields.io/badge/Swagger_docs-/docs-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)](https://order-invoice-api.vercel.app/docs)
 &nbsp;
-[![CI](https://img.shields.io/github/actions/workflow/status/MedAmine-SUDO/order-invoice-api/ci.yml?branch=main&style=for-the-badge&label=tests)](https://github.com/MedAmine-SUDO/order-invoice-api/actions/workflows/ci.yml)
+[![CI](https://img.shields.io/github/actions/workflow/status/mustafaelzoghby/order-invoice-api/ci.yml?branch=main&style=for-the-badge&label=tests)](https://github.com/mustafaelzoghby/order-invoice-api/actions/workflows/ci.yml)
 
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.115+-009688?logo=fastapi&logoColor=white)
@@ -177,7 +177,7 @@ postman/                 ready-to-run collection
 **With Docker** (the only requirement):
 
 ```bash
-git clone https://github.com/MedAmine-SUDO/order-invoice-api.git
+git clone https://github.com/mustafaelzoghby/order-invoice-api.git
 cd order-invoice-api
 docker compose up
 ```
@@ -286,6 +286,17 @@ it would send is all here, issued once and numbered without gaps.
 | `GET` | `/api/v1/reports/sales-journal.csv?start=&end=` | manager | sales journal for the accountant |
 
 Full list with schemas and examples in Swagger at `/docs`.
+
+<br/>
+
+## 👤 Developer
+
+**Mustafa Mahmoud**
+
+- 🌐 **Portfolio:** [mustafa-mahmoud.vercel.app](https://mustafa-mahmoud.vercel.app/)
+- 🐙 **GitHub:** [@mustafaelzoghby](https://github.com/mustafaelzoghby)
+- 📧 **Email:** [mustafaelzoghby7@gmail.com](mailto:mustafaelzoghby7@gmail.com)
+- 📱 **WhatsApp / Phone:** [+20 109 342 1310](https://wa.me/201093421310)
 
 <br/>
 
